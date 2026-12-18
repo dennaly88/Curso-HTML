@@ -4,8 +4,8 @@ frontend:
   phases:
     build:
       commands:
-        - echo "Publicando Curso HTML 2026"
+        - mkdir -p /tmp/site && cp -r ./. /tmp/site/ && mkdir -p dist && cp -r /tmp/site/. dist/
   artifacts:
-    baseDirectory: .
+    baseDirectory: dist
     files:
       - '**/*'
