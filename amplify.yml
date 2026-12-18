@@ -1,14 +1,17 @@
 
+
 version: 1
+
 frontend:
   phases:
     build:
-      commands:
-        - mkdir -p dist
-        - for item in *.html css js images fonts Temas; do if [ -e "$item" ]; then cp -R "$item" dist/; fi; done
+      commands: []
   artifacts:
     baseDirectory: dist
     files:
       - '**/*'
+  cache:
+    paths: []
+
 
 
