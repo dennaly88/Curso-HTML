@@ -5,13 +5,15 @@ frontend:
   phases:
     preBuild:
       commands:
-        - npm install
+        - echo "Proyecto HTML estatico, sin dependencias npm"
     build:
       commands:
-        - npm run build
+        - mkdir -p dist
+        - cp -R *.html css js images fonts Temas dist/
   artifacts:
     baseDirectory: dist
     files:
       - '**/*'
+
 
 
