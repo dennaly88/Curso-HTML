@@ -1,9 +1,11 @@
+
 {
   "name": "curso-html",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "rm -rf dist && mkdir -p dist && find . -maxdepth 1 -type f -exec cp {} dist/ \\; && for d in css js images fonts Temas; do if [ -d \"$d\" ]; then cp -R \"$d\" dist/; fi; done"
+    "build": "node -e \"const fs=require('fs'); const path=require('path'); const src='.'; const out='dist'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true}); for(const item of fs.readdirSync(src)){if(item==='dist'||item==='.git'||item==='node_modules')continue; fs.cpSync(path.join(src,item),path.join(out,item),{recursive:true});} console.log('Build completado correctamente');\""
   }
 }
+
 
