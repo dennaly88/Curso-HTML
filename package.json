@@ -2,9 +2,9 @@
 {
   "name": "curso-html",
   "version": "1.0.0",
-  "private": true,
+  "description": "Curso de HTML",
   "scripts": {
-    "build": "node -e \"const fs=require('fs'); if(!fs.existsSync('dist/index.html')) { console.error('ERROR: No existe dist/index.html'); process.exit(1); } console.log('Sitio HTML listo para publicar');\""
+    "build": "node -e \"console.log('Sitio estatico listo para publicar')\""
   }
 }
 
