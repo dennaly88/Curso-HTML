@@ -1,11 +1,9 @@
-
 {
   "name": "curso-html",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "mkdir -p dist && cp -R ./* dist/ "
+    "build": "rm -rf dist && mkdir -p dist && find . -maxdepth 1 -type f -exec cp {} dist/ \\; && for d in css js images fonts Temas; do if [ -d \"$d\" ]; then cp -R \"$d\" dist/; fi; done"
   }
 }
-
 
