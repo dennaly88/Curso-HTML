@@ -1,10 +1,14 @@
 
+
 version: 1
 frontend:
   phases:
     build:
       commands:
-        - mkdir -p /tmp/site && cp -r ./. /tmp/site/ && mkdir -p dist && cp -r /tmp/site/. dist/
+        - mkdir -p /tmp/site
+        - cp -r . /tmp/site/
+        - mkdir -p dist
+        - cp -r /tmp/site/. dist/
   artifacts:
     baseDirectory: dist
     files:
