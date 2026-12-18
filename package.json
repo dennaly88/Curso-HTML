@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node -e \"const fs=require('fs'); const path=require('path'); const src='.'; const out='dist'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true}); for(const item of fs.readdirSync(src)){if(item==='dist'||item==='.git'||item==='node_modules')continue; fs.cpSync(path.join(src,item),path.join(out,item),{recursive:true});} console.log('Build completado correctamente');\""
+    "build": "node -e \"const fs=require('fs'); if(!fs.existsSync('dist/index.html')) { console.error('ERROR: No existe dist/index.html'); process.exit(1); } console.log('Sitio HTML listo para publicar');\""
   }
 }
+
 
 
