@@ -1,1 +1,11 @@
 
+
+{
+  "name": "curso-html",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curso de HTML",
+  "scripts": {
+    "build": "mkdir -p /tmp/site && cp -r index.html bloque.html contenido.html elementos.html enlaces.html estructura.html etiquetas.html formularios.html css js images fonts Temas /tmp/site/ && mkdir -p dist && cp -r /tmp/site/. dist/"
+  }
+}
