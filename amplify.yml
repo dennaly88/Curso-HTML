@@ -1,0 +1,11 @@
+
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - echo "Publicando Curso HTML 2026"
+  artifacts:
+    baseDirectory: .
+    files:
+      - '**/*'
