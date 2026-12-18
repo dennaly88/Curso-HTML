@@ -1,19 +1,14 @@
 
-
 version: 1
 frontend:
   phases:
-    preBuild:
-      commands:
-        - echo "Proyecto HTML estatico, sin dependencias npm"
     build:
       commands:
         - mkdir -p dist
-        - cp -R *.html css js images fonts Temas dist/
+        - for item in *.html css js images fonts Temas; do if [ -e "$item" ]; then cp -R "$item" dist/; fi; done
   artifacts:
     baseDirectory: dist
     files:
       - '**/*'
-
 
 
