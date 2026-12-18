@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "rm -rf dist && mkdir -p dist && cp -R *.html css js images fonts Temas dist/"
+    "build": "mkdir -p dist && cp -R ./* dist/ "
   }
 }
+
 
